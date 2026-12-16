@@ -1,0 +1,19 @@
+# TEMPLATE - before publishing, replace with the exact versions from the
+# environment you ran the notebooks in, e.g.:
+#     conda env export --no-builds > environment.yml
+name: sdm3d
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - xgboost
+  - matplotlib
+  - cartopy
+  - shapely
+  - cmocean
+  - pyarrow
+  - jupyterlab
